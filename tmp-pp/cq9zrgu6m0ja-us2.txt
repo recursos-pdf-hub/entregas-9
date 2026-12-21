@@ -1,0 +1,41 @@
+<div id="hm" lang="ja">
+<style>
+#hm{max-width:520px;margin:0 auto;padding:20px 14px 30px;font-family:"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic","Noto Sans JP",Meiryo,sans-serif;text-align:center;background:#FBF8F1;color:#0F1A3A;box-sizing:border-box;overflow-wrap:anywhere;word-break:normal;line-break:strict}
+#hm *{box-sizing:border-box;font-style:normal}
+#hm .hm-kick{display:inline-block;background:#1F3B73;color:#fff;font-size:12.5px;font-weight:800;letter-spacing:.02em;line-height:1.5;padding:7px 13px;border-radius:16px;margin:0 0 12px}
+#hm h1{font-family:'Noto Serif JP','Hiragino Mincho ProN',"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic","Noto Sans JP",Meiryo,sans-serif;font-size:22px;line-height:1.5;margin:0 0 10px;color:#070F24;font-weight:900}
+#hm .hm-sub{font-size:15px;line-height:1.85;margin:0 0 18px;color:#5B6585;text-align:left}
+#hm .hm-img{display:block;width:100%;max-width:340px;height:auto;margin:0 auto 14px;border-radius:14px}
+#hm .hm-box{background:#FFFFFF;border:1px solid #E8E2D3;border-top:5px solid #B8892E;border-radius:16px;padding:18px 14px 14px;margin:0 0 16px;box-shadow:0 6px 22px rgba(7,15,36,.10);position:relative}
+#hm .hm-tag{position:absolute;top:-15px;right:12px;background:#D4A94E;color:#070F24;font-weight:900;font-size:13px;padding:6px 11px;border-radius:10px;transform:rotate(3deg);box-shadow:0 3px 8px rgba(0,0,0,.15)}
+#hm .hm-name{display:block;font-family:"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic","Noto Sans JP",Meiryo,sans-serif;font-weight:900;font-size:18px;line-height:1.5;color:#070F24;margin:4px 0 4px}
+#hm ul{list-style:none;padding:0;margin:10px 0 0;text-align:left}
+#hm li{font-size:14px;line-height:1.7;padding:8px 0 8px 26px;border-top:1px solid #E8E2D3;position:relative}
+#hm li:before{content:'✓';position:absolute;left:4px;top:8px;color:#1F3B73;font-weight:800}
+#hm .hm-price{font-size:18px;margin:6px 0 4px;color:#5B6585}
+#hm .hm-price s{opacity:.75}
+#hm .hm-price b{font-size:30px;color:#B8892E;font-weight:800}
+#hm .hm-line{font-size:14px;line-height:1.7;margin:0 0 10px;color:#5B6585}
+#hm .hm-cierre{font-size:14.5px;line-height:1.8;color:#0F1A3A;background:#F3E7CC;border-left:4px solid #B8892E;border-radius:12px;padding:12px 14px;margin:0 0 14px;text-align:left}
+#hm .hm-gar{font-size:13.5px;line-height:1.7;color:#5B6585;margin:0 0 10px}
+#hm .hm-timer{font-size:16px;font-weight:800;color:#1F3B73;margin:4px 0 12px;line-height:1.5}
+#hm .hm-btn{display:block;width:100%;min-height:64px;padding:14px;margin:0 0 10px;border:0;border-radius:12px;color:#fff;font-size:16.5px;line-height:1.5;font-weight:800;cursor:pointer;font-family:inherit;word-break:normal;line-break:strict;overflow-wrap:anywhere}
+#hm .hm-si{background:linear-gradient(#1F3B73,#14275A);box-shadow:0 4px 0 #070F24}
+#hm .hm-no{background:linear-gradient(#7C86A3,#5B6585);box-shadow:0 4px 0 #3F4866;font-size:14.5px}
+#hm .hm-safe{font-size:12.5px;line-height:1.7;color:#5B6585;margin:8px 0 0}
+#hm .hm-dis{font-size:11px;line-height:1.7;color:#5B6585;margin:10px 0 0;opacity:.85}
+</style>
+<span class="hm-kick">{first-name}さん、教材を開く前に、もうひとつだけ</span>
+<h1>評価と運動の知識を、「臨床での考え方」に変えるための30症例</h1>
+<p class="hm-sub">知識は十分にあるのに、実際の患者さんの前では、迷うことがあります。この所見は様子を見てよいのか。運動を始めてよいのか。医師に相談するのは、どのタイミングか。判断の型は、症例を重ねることで身についていきます。このパックには、初診の中学生から、男子、装具中、スポーツ、呼吸、学校、保護者対応、紹介の判断まで、架空症例30を、データ・評価・臨床推論・方針・再評価の流れで収録しています。さらに、自分の担当症例を6ステップで記録する、症例検討シートもついています。</p>
+<img class="hm-img" src="https://aekpgsbqjzqntlbucbts.supabase.co/storage/v1/object/public/store-resources/32193592-fd3c-4428-a434-f80a25b85576/1797895741345_ej-pp-oto2-94e3c578.jpg" alt="症例で学ぶ側弯症の臨床推論30™">
+<div class="hm-box"><span class="hm-name">症例で学ぶ側弯症の臨床推論30™</span><ul><li>本編 症例で学ぶ側弯症の臨床推論30™：架空症例30を、データ・評価・臨床推論・方針・再評価の流れで解説（20ページ）</li><li>初診、男子、装具、スポーツ、呼吸、学校、保護者対応、紹介の判断まで。臨床推論の6ステップと、紹介・受診の目安一覧つき</li><li>特典：症例検討シート（臨床推論の記録用テンプレート）（7ページ）</li><li>症例はすべて架空です。診断・治療方針は医師が決めます</li></ul></div>
+<p class="hm-price"><s>{compare}</s> → <b>{price}</b></p>
+<p class="hm-cierre">次に似た症例に出会ったとき、「前に考えたことがある」と思えるか、また一から迷うか、それだけの違いです。</p>
+<p class="hm-gar">7日間返金保証。ご満足いただけない場合は、お支払いの全額を返金します。</p>
+<p class="hm-timer">このオファーの終了まで、あと {timer}</p>
+<button type="button" data-pp-accept class="hm-btn hm-si">はい、30症例の症例集がほしいです</button>
+<button type="button" data-pp-decline class="hm-btn hm-no">いいえ、結構です。症例は経験の中で学びます</button>
+<p class="hm-safe">安全なお支払い · すぐにアクセス · 1回払い</p>
+<p class="hm-dis">デジタル商品（PDF）· 1回払い · 本教材は理学療法士など医療専門職のための学習・臨床参考資料です。医師の診断・治療方針や個々の評価に代わるものではありません。運動の方向・量・進め方は、担当医の方針と担当セラピストの評価にもとづいて決めてください。</p>
+</div>
